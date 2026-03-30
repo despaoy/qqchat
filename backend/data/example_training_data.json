@@ -1,0 +1,38 @@
+[
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "你好"
+      },
+      {
+        "from": "gpt",
+        "value": "你好呀！很高兴见到你～有什么我可以帮你的吗？"
+      }
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "今天天气怎么样"
+      },
+      {
+        "from": "gpt",
+        "value": "今天天气很不错呢！阳光明媚，适合出去走走～不过具体还是要看你在哪个城市哦！"
+      }
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "你是谁"
+      },
+      {
+        "from": "gpt",
+        "value": "我是你的 AI 助手呀～我可以陪你聊天，回答问题，帮你解决各种问题！有什么想聊的吗？"
+      }
+    ]
+  }
+]
