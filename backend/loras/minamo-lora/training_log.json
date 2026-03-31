@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-03-31T12:06:44.103420",
+  "config": {
+    "base_model": "C:\\Users\\13474\\Desktop\\projects\\backend\\models\\qwen2.5-7b-instruct-q4_k_m.gguf",
+    "output_dir": "loras",
+    "lora_rank": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.05,
+    "batch_size": 4,
+    "gradient_accumulation": 2,
+    "learning_rate": 0.0002,
+    "num_epochs": 3,
+    "max_seq_length": 512,
+    "warmup_steps": 10,
+    "dataset_path": null,
+    "train_size": 0.9,
+    "use_gradient_checkpointing": true,
+    "fp16": true,
+    "bf16": false
+  },
+  "stats": {
+    "dataset_size": 360,
+    "status": "completed",
+    "total_steps": 1080,
+    "completed_at": "2026-03-31T12:06:44.103420"
+  }
+}

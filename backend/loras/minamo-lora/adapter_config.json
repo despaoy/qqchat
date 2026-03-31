@@ -1,0 +1,17 @@
+{
+  "base_model_name_or_path": "C:\\Users\\13474\\Desktop\\projects\\backend\\models\\qwen2.5-7b-instruct-q4_k_m.gguf",
+  "task_type": "CAUSAL_LM",
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "modules_to_save": null,
+  "fan_in_fan_out": false,
+  "bias": "none",
+  "inference_mode": true
+}
